@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+desktop.ini
+
+# Entornos
+.env
+.venv/
+
+# Datos locales (pero permitimos un README interno)
+data/
+!data/README_data.md
