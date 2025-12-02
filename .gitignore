@@ -9,5 +9,5 @@ desktop.ini
 .venv/
 
 # Datos locales (pero permitimos un README interno)
-data/
+data/*
 !data/README_data.md
