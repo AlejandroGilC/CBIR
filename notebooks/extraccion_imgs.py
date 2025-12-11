@@ -12,39 +12,9 @@ from pathlib import Path
 
 dataset_path = Path("./datos/train")
 
-# train_path = Path("subset/train")
 
 classes = ["boxing", "motorcycle racing", "water polo", "skydiving", "surfing", 
            "olympic wrestling", "formula 1 racing", "polo", "football", "giant slalom"]
-
-"""
-# Número de clases y de imágenes por clase
-NUM_CLASSES = 10
-IMAGES_PER_CLASS = 100
-
-# --- CREAR CARPETA DE SALIDA ---
-train_path.mkdir(parents=True, exist_ok=True)
-
-# --- PROCESAR CADA CLASE ---
-for cls in classes:
-    src_dir = dataset_path / cls
-    dst_dir = train_path / cls
-    dst_dir.mkdir(parents=True, exist_ok=True)
-    
-    # Listar imágenes
-    images = sorted([f for f in os.listdir(src_dir) if f.lower().endswith(('.jpg', '.jpeg', '.png'))])
-    selected_images = images[:IMAGES_PER_CLASS]
-    
-    # Copiar las imágenes seleccionadas
-    for img in selected_images:
-        src_file = src_dir / img
-        dst_file = dst_dir / img
-        shutil.copy2(src_file, dst_file)
-    
-    print(f"Copiadas {len(selected_images)} imágenes de {cls}")
-
-print("\n✅ Dataset reducido creado en:", train_path.resolve())
-"""
 
 val_path = Path("./datos/valid")
 test_path = Path("./datos/test")

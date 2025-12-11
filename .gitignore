@@ -11,3 +11,5 @@ desktop.ini
 # Datos locales (pero permitimos un README interno)
 data/*
 !data/README_data.md
+
+notebooks/extraccion_imgs.py   
