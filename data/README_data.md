@@ -20,8 +20,3 @@ Aquí deben colocarse **localmente** (no se suben al repositorio):
 ## En la carpeta `data/feautures/` debe colocarse:
 
 - Debe colocar los vecores de características obtenidos en la tarea 4, junto con los archivos path_train.txt y path_test.csv
-
-
-## Debe quedar la carpeta de la siguiente manera
-
-![alt text](image.png)

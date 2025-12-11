@@ -15,7 +15,8 @@ Este repositorio contiene la implementación completa de un sistema **CBIR (Cont
 
 ## 📁 Estructura del repositorio
 
-cbir-faiss-practica/
+```
+CBIR/
 ├─ notebooks/
 │ ├─ 3preprocesamiento.ipynb
 │ ├─ 4feature_extractors.ipynb
@@ -39,6 +40,7 @@ cbir-faiss-practica/
         └─ train/
         └─ test/
     └─ README_data.md
+```
 
 ### Carpeta `notebooks/`
 Contiene los cuadernos de la práctica:
