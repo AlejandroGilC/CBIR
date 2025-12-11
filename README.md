@@ -4,7 +4,7 @@ Autores:
 - David García Prieto
 - Alejandro Gil Castro
 
-Este repositorio contiene la implementación completa de un sistema **CBIR (Content-Based Image Retrieval)** del dataset [[https://www.kaggle.com/datasets/gpiosenka/sports-classification]] usando **FAISS**, incluyendo:
+Este repositorio contiene la implementación completa de un sistema **CBIR (Content-Based Image Retrieval)** del dataset *https://www.kaggle.com/datasets/gpiosenka/sports-classification* usando **FAISS**, incluyendo:
 
 - Preprocesado del dataset  
 - Extracción de características (varios extractores)  
